@@ -2,6 +2,10 @@
 
 <!-- mcp-name: com.hasdata/walmart -->
 
+This server gives AI clients the [HasData Walmart API](https://hasdata.com/apis/walmart-api?utm_source=github&utm_medium=syndication&utm_campaign=walmart-mcp).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=walmart-mcp) | [API documentation](https://docs.hasdata.com/apis/walmart/search?utm_source=github&utm_medium=syndication&utm_campaign=walmart-mcp)
+
 A hosted [Walmart MCP server](https://hasdata.com/mcp/walmart?utm_source=github&utm_medium=syndication&utm_campaign=walmart-mcp&utm_content=readme-intro) that gives Claude, Cursor, Windsurf and any other MCP client three read-only Walmart tools. Run a keyword or category search, read one item with the seller holding the buy box, and page through its customer reviews, all as structured JSON, with no Walmart developer account and nothing to host.
 
 It reads public Walmart pages that a signed-out visitor can see, on `walmart.com` and `walmart.ca`.
