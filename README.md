@@ -444,6 +444,7 @@ Reviews carry an author name as the reviewer chose to publish it, along with a v
 
 ## HasData links
 
+- [Walmart Scraper API](https://hasdata.com/apis/walmart-api?utm_source=github&utm_medium=syndication&utm_campaign=walmart-mcp), the product page and request builder
 - [Walmart API documentation](https://docs.hasdata.com/apis/walmart/search?utm_source=github&utm_medium=syndication&utm_campaign=walmart-mcp), the REST endpoints behind these tools
 - [MCP server documentation](https://docs.hasdata.com/mcp-server?utm_source=github&utm_medium=syndication&utm_campaign=walmart-mcp)
 - [Pricing](https://hasdata.com/prices?utm_source=github&utm_medium=syndication&utm_campaign=walmart-mcp)
